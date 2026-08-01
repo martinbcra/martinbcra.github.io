@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Fernando M. Martin"
+  site-url: "https://martinbcra.github.io"
+  description: "Research and policy work by Fernando M. Martin"
+  navbar:
+    background: "#18364d"
+    foreground: "#f7fafc"
+    title: "Fernando M. Martin"
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: Policy
+        href: policy.qmd
+      - text: About
+        href: about.qmd
+      - text: CV
+        href: cv.qmd
+  page-footer:
+    left: "© Fernando M. Martin"
+    right: "Views expressed here are my own and do not necessarily reflect those of the Federal Reserve Bank of St. Louis or the Federal Reserve System."
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    include-before-body: _includes/profile-bar.html
+    link-external-newwindow: true
+    anchor-sections: false
+    smooth-scroll: true
+    mainfont: "Inter, Segoe UI, Arial, sans-serif"
+
+execute:
+  freeze: auto
+

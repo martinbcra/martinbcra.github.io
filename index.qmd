@@ -1,0 +1,82 @@
+---
+title: "Home"
+pagetitle: "Fernando M. Martin"
+description: "Research and policy work by Fernando M. Martin"
+title-block-style: none
+---
+
+```{=html}
+<section class="home-hero">
+  <div class="home-intro">
+    <p><strong>My research spans</strong> monetary economics; inflation; fiscal and monetary policy; central bank independence; sovereign debt and default; international economics; banking, financial markets and payment systems; cryptocurrencies and decentralized finance; and dynamic contracts and risk sharing.</p>
+    <div class="home-actions">
+      <a href="research.html">Explore my research</a>
+      <a href="policy.html">Read policy work</a>
+    </div>
+  </div>
+  <img class="portrait" src="assets/fernando-martin.jpg" alt="Fernando M. Martin">
+</section>
+
+<section class="home-band">
+  <div class="section-heading">
+    <h2>Current Research</h2>
+    <a href="research.html#working-papers">All working papers →</a>
+  </div>
+  <div class="paper-grid">
+    <article class="paper-card">
+      <span class="item-number">01</span>
+      <h3><a href="https://s3.amazonaws.com/real.stlouisfed.org/wp/2025/2025-004.pdf">Monetary Policy and the COVID-19 Inflation Shock</a></h3>
+      <p>With David Andolfatto</p>
+    </article>
+    <article class="paper-card">
+      <span class="item-number">02</span>
+      <h3><a href="https://doi.org/10.20955/wp.2025.025">Taxation and the Global Allocation of Intangibles</a></h3>
+      <p>With Jesse LaBelle and Ana María Santacreu</p>
+    </article>
+    <article class="paper-card">
+      <span class="item-number">03</span>
+      <h3><a href="https://s3.amazonaws.com/real.stlouisfed.org/wp/2020/2020-040.pdf">Fiscal Dominance</a></h3>
+    </article>
+  </div>
+</section>
+
+<section class="home-lower">
+  <div class="selected-panel">
+    <div class="section-heading">
+      <h2>Selected Publications</h2>
+      <a href="research.html#journal-publications">All publications →</a>
+    </div>
+    <article class="selected-publication">
+      <span>2025</span>
+      <div><h3><a href="https://www.aeaweb.org/articles?id=10.1257/mac.20220294">Domestic Policies and Sovereign Default</a></h3><p>With Emilio Espino, Julian Kozlowski and Juan M. Sánchez · <em>American Economic Journal: Macroeconomics</em></p></div>
+    </article>
+    <article class="selected-publication">
+      <span>2020</span>
+      <div><h3><a href="https://academic.oup.com/restud/article-abstract/87/5/2049/5575082">Money, Banking and Financial Markets</a></h3><p>With David Andolfatto and Aleksander Berentsen · <em>Review of Economic Studies</em></p></div>
+    </article>
+    <article class="selected-publication">
+      <span>2015</span>
+      <div><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0014292115000975">Debt, Inflation and Central Bank Independence</a></h3><p><em>European Economic Review</em></p></div>
+    </article>
+    <article class="selected-publication">
+      <span>2011</span>
+      <div><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0304393211000122">On the Joint Determination of Fiscal and Monetary Policy</a></h3><p><em>Journal of Monetary Economics</em></p></div>
+    </article>
+    <article class="selected-publication">
+      <span>2009</span>
+      <div><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S1094202509000180">A Positive Theory of Government Debt</a></h3><p><em>Review of Economic Dynamics</em></p></div>
+    </article>
+  </div>
+  <aside class="policy-panel">
+    <span class="eyebrow">Latest policy writing</span>
+    <p class="policy-date">July 15, 2026 · On the Economy</p>
+    <h2><a href="https://www.stlouisfed.org/on-the-economy/2026/jul/between-headline-core-inflation-excluding-energy-goods">Between Headline and Core: Inflation Excluding Energy Goods</a></h2>
+    <hr>
+    <p class="policy-date">March 3, 2026 · On the Economy</p>
+    <h3><a href="https://www.stlouisfed.org/on-the-economy/2026/mar/dual-mandate-balancing-current-tensions-inflation-employment">The Dual Mandate in Conflict: Balancing Current Tensions between Inflation and Employment</a></h3>
+    <hr>
+    <p class="policy-date">October 17, 2025 · On the Economy</p>
+    <h3><a href="https://www.stlouisfed.org/on-the-economy/2025/oct/is-us-above-target-inflation-regime">Is the U.S. in an Above-Target Inflation Regime?</a></h3>
+  </aside>
+</section>
+```

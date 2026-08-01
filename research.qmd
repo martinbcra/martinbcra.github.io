@@ -1,0 +1,217 @@
+---
+title: "Research"
+description: "Working papers and research publications by Fernando M. Martin"
+title-block-style: none
+---
+
+::: {.publication-page}
+::: {.page-intro}
+<span class="eyebrow">Research</span>
+
+# Working and published research
+
+Research on monetary economics, fiscal and monetary policy, sovereign debt, banking and financial markets and dynamic contracts.
+:::
+
+::: {.content-section .working-list}
+## Working Papers
+
+::: {.publication-entry}
+<span>01</span>
+
+[**Monetary Policy and the COVID-19 Inflation Shock**](https://s3.amazonaws.com/real.stlouisfed.org/wp/2025/2025-004.pdf), with David Andolfatto.
+:::
+
+::: {.publication-entry}
+<span>02</span>
+
+[**Taxation and the Global Allocation of Intangibles**](https://doi.org/10.20955/wp.2025.025), with Jesse LaBelle and Ana María Santacreu.
+:::
+
+::: {.publication-entry}
+<span>03</span>
+
+[**Fiscal Dominance**](https://s3.amazonaws.com/real.stlouisfed.org/wp/2020/2020-040.pdf).
+:::
+
+::: {.publication-entry}
+<span>04</span>
+
+[**How to Starve the Beast: Fiscal Policy Rules**](https://research.stlouisfed.org/wp/more/2019-026).
+:::
+
+::: {.publication-entry}
+<span>05</span>
+
+[**Time-Consistent Debt**](https://ideas.repec.org/p/red/sed006/210.html), with Per Krusell and José-Víctor Ríos-Rull.
+:::
+:::
+
+::: {.content-section}
+## Journal Publications
+
+::: {.publication-entry}
+<span>2025</span>
+
+[**Policy Rules and Large Crises in Emerging Markets**](https://doi.org/10.1016/j.jinteco.2025.104179), with Emilio Espino, Julian Kozlowski and Juan M. Sánchez. *Journal of International Economics*, 158, 104179.
+:::
+
+::: {.publication-entry}
+<span>2025</span>
+
+[**Domestic Policies and Sovereign Default**](https://www.aeaweb.org/articles?id=10.1257/mac.20220294), with Emilio Espino, Julian Kozlowski and Juan M. Sánchez. *American Economic Journal: Macroeconomics*, 17(3): 74–113.
+:::
+
+::: {.publication-entry}
+<span>2023</span>
+
+[**Welfare-Enhancing Inflation and Liquidity Premia**](https://www.sciencedirect.com/science/article/abs/pii/S1094202523000601), with David Andolfatto. *Review of Economic Dynamics*, 51: 1036–1047.
+:::
+
+::: {.publication-entry}
+<span>2023</span>
+
+[**External Shocks versus Domestic Policies in Emerging Markets**](https://research.stlouisfed.org/publications/review/2023/03/24/external-shocks-versus-domestic-policies-in-emerging-markets), with Emilio Espino, Julian Kozlowski and Juan Sánchez. *Federal Reserve Bank of St. Louis Review*, 105(2): 108–121.
+:::
+
+::: {.publication-entry}
+<span>2023</span>
+
+[**The Economic Impact of COVID-19 around the World**](https://research.stlouisfed.org/publications/review/2023/03/09/the-economic-impact-of-covid-19-around-the-world), with Juan M. Sánchez and Olivia Wilkinson. *Federal Reserve Bank of St. Louis Review*, 105(2): 74–88.
+:::
+
+::: {.publication-entry}
+<span>2022</span>
+
+[**The Blockchain Revolution: Decoding Digital Currencies**](https://research.stlouisfed.org/publications/review/2022/07/14/the-blockchain-revolution-decoding-digital-currencies), with David Andolfatto. *Federal Reserve Bank of St. Louis Review*, 104(3): 149–165.
+:::
+
+::: {.publication-entry}
+<span>2020</span>
+
+[**Money, Banking and Financial Markets**](https://academic.oup.com/restud/article-abstract/87/5/2049/5575082), with David Andolfatto and Aleksander Berentsen. *Review of Economic Studies*, 87(5): 2049–2086.
+:::
+
+::: {.publication-entry}
+<span>2018</span>
+
+[**Markov-Perfect Risk Sharing, Moral Hazard and Limited Commitment**](https://www.sciencedirect.com/science/article/abs/pii/S0165188918301775), with Alexander Karaivanov. *Journal of Economic Dynamics and Control*, 94: 1–23.
+:::
+
+::: {.publication-entry}
+<span>2018</span>
+
+[**Monetary Policy and Liquid Government Debt**](https://www.sciencedirect.com/science/article/abs/pii/S0165188918300575), with David Andolfatto. *Journal of Economic Dynamics and Control*, 89: 183–199.
+:::
+
+::: {.publication-entry}
+<span>2017</span>
+
+[**Rehypothecation and Liquidity**](https://www.sciencedirect.com/science/article/abs/pii/S0014292117301745), with David Andolfatto and Shengxing Zhang. *European Economic Review*, 100: 488–505.
+:::
+
+::: {.publication-entry}
+<span>2016</span>
+
+[**Market Power and Asset Contractibility in Dynamic Insurance Contracts**](https://research.stlouisfed.org/publications/review/2016/06/17/market-power-and-asset-contractibility-in-dynamic-insurance-contracts/), with Alexander Karaivanov. *Federal Reserve Bank of St. Louis Review*, 98(2): 111–127.
+:::
+
+::: {.publication-entry}
+<span>2015</span>
+
+[**Debt, Inflation and Central Bank Independence**](https://www.sciencedirect.com/science/article/abs/pii/S0014292115000975). *European Economic Review*, 79: 129–150.
+:::
+
+::: {.publication-entry}
+<span>2015</span>
+
+[**Policy and Welfare Effects of Within-Period Commitment**](https://doi.org/10.1017/S1365100513000886). *Macroeconomic Dynamics*, 19(7): 1401–1426.
+:::
+
+::: {.publication-entry}
+<span>2015</span>
+
+[**Dynamic Optimal Insurance and Lack of Commitment**](https://www.sciencedirect.com/science/article/abs/pii/S109420251400026X), with Alexander Karaivanov. *Review of Economic Dynamics*, 18(2): 287–305.
+:::
+
+::: {.publication-entry}
+<span>2013</span>
+
+[**Information Disclosure and Exchange Media**](https://www.sciencedirect.com/science/article/abs/pii/S1094202512000543), with David Andolfatto. *Review of Economic Dynamics*, 16(3): 527–539.
+:::
+
+::: {.publication-entry}
+<span>2013</span>
+
+[**Government Policy in Monetary Economies**](https://onlinelibrary.wiley.com/doi/10.1111/j.1468-2354.2012.00730.x). *International Economic Review*, 54(1): 185–217.
+:::
+
+::: {.publication-entry}
+<span>2012</span>
+
+[**Sovereign Debt: A Modern Greek Tragedy**](https://research.stlouisfed.org/publications/review/2012/09/04/sovereign-debt-a-modern-greek-tragedy), with Christopher J. Waller. *Federal Reserve Bank of St. Louis Review*, 94(5): 321–340.
+:::
+
+::: {.publication-entry}
+<span>2012</span>
+
+[**Government Policy Response to War-Expenditure Shocks**](https://www.degruyter.com/document/doi/10.1515/1935-1690.2151/html). *The B.E. Journal of Macroeconomics: Contributions*, 12(1): 1–40.
+:::
+
+::: {.publication-entry}
+<span>2011</span>
+
+[**On the Joint Determination of Fiscal and Monetary Policy**](https://www.sciencedirect.com/science/article/abs/pii/S0304393211000122). *Journal of Monetary Economics*, 58(2): 132–145.
+:::
+
+::: {.publication-entry}
+<span>2010</span>
+
+[**Markov-Perfect Capital and Labor Taxes**](https://www.sciencedirect.com/science/article/abs/pii/S0165188909001948). *Journal of Economic Dynamics and Control*, 34(3): 503–521.
+:::
+
+::: {.publication-entry}
+<span>2009</span>
+
+[**A Positive Theory of Government Debt**](https://www.sciencedirect.com/science/article/abs/pii/S1094202509000180). *Review of Economic Dynamics*, 12(4): 608–631.
+:::
+:::
+
+::: {.content-section}
+## Book Chapters
+
+::: {.publication-entry}
+<span>2022</span>
+
+**The Return of Inflation?** In James A. Dorn, ed., [*Populism and the Future of the Fed*](https://www.cato.org/books/populism-future-fed), Cato Institute, Chapter 9, pp. 131–143.
+:::
+:::
+
+::: {.content-section}
+## Other Publications
+
+::: {.publication-entry}
+<span>2025</span>
+
+[**Implications of Inflation Dynamics for Monetary Policy Strategies**](https://doi.org/10.17016/FEDS.2025.072), with Hess Chung, Callum Jones and Antoine Lepetit. *FEDS Paper* 2025-72.
+:::
+
+::: {.publication-entry}
+<span>2025</span>
+
+[**An Assessment of Canada’s 2021–22 Inflation Surge**](https://cdhowe.org/wp-content/uploads/2025/07/Commentary_688-2.pdf), with David Andolfatto. *C.D. Howe Institute Commentary* 688.
+:::
+
+::: {.publication-entry}
+<span>2018</span>
+
+[**Fiscal and Monetary Policies: Where We Are and the Road Ahead**](https://www.sciencedirect.com/science/article/pii/S016518891830099X). *Journal of Economic Dynamics and Control*, 89: 2–4.
+:::
+
+::: {.publication-entry}
+<span>1999</span>
+
+[**Financiaciones por Actividad Económica**](https://cdi.mecon.gob.ar/bases/docelec/sm/sm1174.pdf). Banco Central de la República Argentina, Nota Técnica No. 5.
+:::
+:::
+:::

@@ -1,0 +1,365 @@
+---
+title: "Policy"
+description: "Policy publications and blog posts by Fernando M. Martin"
+title-block-style: none
+---
+
+::: {.publication-page}
+::: {.page-intro}
+<span class="eyebrow">Policy</span>
+
+# Policy writing
+
+Accessible analysis of inflation, fiscal and monetary policy, government debt, financial markets and payment systems.
+:::
+
+::: {.content-section .policy-list}
+## On the Economy Blog
+
+::: {.publication-entry}
+<span>Jul. 15, 2026</span>
+
+[**Between Headline and Core: Inflation Excluding Energy Goods**](https://www.stlouisfed.org/on-the-economy/2026/jul/between-headline-core-inflation-excluding-energy-goods)
+:::
+
+::: {.publication-entry}
+<span>Mar. 3, 2026</span>
+
+[**The Dual Mandate in Conflict: Balancing Current Tensions between Inflation and Employment**](https://www.stlouisfed.org/on-the-economy/2026/mar/dual-mandate-balancing-current-tensions-inflation-employment)
+:::
+
+::: {.publication-entry}
+<span>Oct. 17, 2025</span>
+
+[**Is the U.S. in an Above-Target Inflation Regime?**](https://www.stlouisfed.org/on-the-economy/2025/oct/is-us-above-target-inflation-regime)
+:::
+
+::: {.publication-entry}
+<span>Mar. 6, 2025</span>
+
+[**The Fiscal Origin of the COVID-19 Price Surge**](https://www.stlouisfed.org/on-the-economy/2025/mar/fiscal-origin-covid19-price-surge)
+:::
+
+::: {.publication-entry}
+<span>Feb. 25, 2025</span>
+
+[**The Road to 2% Inflation: Are We There Yet?**](https://www.stlouisfed.org/on-the-economy/2025/feb/road-inflation-are-we-there-yet)
+:::
+
+::: {.publication-entry}
+<span>Oct. 19, 2023</span>
+
+[**Is Inflation on the Way Out or Here to Stay?**](https://www.stlouisfed.org/on-the-economy/2023/oct/inflation-way-out-here-stay)
+:::
+
+::: {.publication-entry}
+<span>May 9, 2023</span>
+
+[**Where Might Inflation Head?**](https://www.stlouisfed.org/on-the-economy/2023/may/where-might-inflation-head)
+:::
+
+::: {.publication-entry}
+<span>May 8, 2023</span>
+
+[**Understanding the Recent Behavior of Inflation**](https://www.stlouisfed.org/on-the-economy/2023/may/understanding-recent-behavior-inflation)
+:::
+
+::: {.publication-entry}
+<span>Oct. 17, 2022</span>
+
+[**Inflation Is Still High and Widespread**](https://www.stlouisfed.org/on-the-economy/2022/oct/inflation-still-high-widespread)
+:::
+
+::: {.publication-entry}
+<span>Apr. 12, 2022</span>
+
+[**2021: The Year of High Inflation**](https://www.stlouisfed.org/on-the-economy/2022/apr/2021-year-high-inflation)
+:::
+
+::: {.publication-entry}
+<span>Oct. 19, 2021</span>
+
+[**How Widespread Are Price Increases in the U.S.?**](https://www.stlouisfed.org/on-the-economy/2021/october/how-widespread-price-increases)
+:::
+
+::: {.publication-entry}
+<span>Oct. 7, 2021</span>
+
+[**What Are the Risks for Future Inflation?**](https://www.stlouisfed.org/on-the-economy/2021/october/what-risks-future-inflation)
+:::
+
+::: {.publication-entry}
+<span>Apr. 5, 2021</span>
+
+[**Is Inflation Making a Comeback?**](https://www.stlouisfed.org/on-the-economy/2021/april/inflation-making-comeback)
+:::
+
+::: {.publication-entry}
+<span>Dec. 1, 2020</span>
+
+[**Financing the U.S. Response to COVID-19**](https://www.stlouisfed.org/on-the-economy/2020/december/financing-response-covid19)
+:::
+
+::: {.publication-entry}
+<span>Jun. 16, 2020</span>
+
+[**The Impact of the Fed’s Response to COVID-19 So Far**](https://www.stlouisfed.org/on-the-economy/2020/june/impact-feds-response-covid19)
+:::
+
+::: {.publication-entry}
+<span>Nov. 14, 2019</span>
+
+[**Monetary Policy’s Potential Effects on the Deficit, Debt and Fiscal Policy**](https://www.stlouisfed.org/on-the-economy/2019/november/monetary-policy-effects-deficit-debt-fiscal-policy)
+:::
+
+::: {.publication-entry}
+<span>May 7, 2019</span>
+
+[**Foreign Demand for Currency and the Fed’s Balance Sheet**](https://www.stlouisfed.org/on-the-economy/2019/may/foreign-demand-currency-fed-balance-sheet)
+:::
+
+::: {.publication-entry}
+<span>Dec. 10, 2018</span>
+
+[**Safe Assets in the U.S. Economy**](https://www.stlouisfed.org/on-the-economy/2018/december/safe-assets-us-economy)
+:::
+
+::: {.publication-entry}
+<span>Oct. 15, 2018</span>
+
+[**Fed Policies’ Continued Effects on Short-Term Liquidity Markets**](https://www.stlouisfed.org/on-the-economy/2018/october/fed-policies-continued-effects-short-term-liquidity-markets)
+:::
+
+::: {.publication-entry}
+<span>Aug. 6, 2018</span>
+
+[**GDP, Labor Force Participation and Economic Growth**](https://www.stlouisfed.org/on-the-economy/2018/august/gdp-labor-force-participation-economic-growth)
+:::
+
+::: {.publication-entry}
+<span>Jan. 4, 2018</span>
+
+[**How Fiscal Realities Intersect with Monetary Policy**](https://www.stlouisfed.org/on-the-economy/2018/january/fiscal-realities-intersect-monetary-policy)
+:::
+
+::: {.publication-entry}
+<span>Oct. 9, 2017</span>
+
+[**How Might Increases in the Fed Funds Rate Impact Other Interest Rates?**](https://www.stlouisfed.org/on-the-economy/2017/october/increases-fed-funds-rate-impact-other-interest-rates)
+:::
+
+::: {.publication-entry}
+<span>Mar. 30, 2017</span>
+
+[**Where Is the Federal Budget Going?**](https://www.stlouisfed.org/on-the-economy/2017/march/where-federal-budget-going)
+:::
+
+::: {.publication-entry}
+<span>Feb. 9, 2017</span>
+
+[**Why Does Economic Growth Keep Slowing Down?**](https://www.stlouisfed.org/on-the-economy/2017/february/why-economic-growth-slowing-down)
+:::
+
+::: {.publication-entry}
+<span>Dec. 5, 2016</span>
+
+[**Durable Goods Prove a Drag on Inflation**](https://www.stlouisfed.org/on-the-economy/2016/december/durable-goods-prove-drag-inflation)
+:::
+
+::: {.publication-entry}
+<span>May 11, 2015</span>
+
+[**Who Holds the U.S. Public Debt?**](https://www.stlouisfed.org/on-the-economy/2015/may/who-holds-the-us-public-debt)
+:::
+
+::: {.publication-entry}
+<span>Jun. 23, 2014</span>
+
+[**Three Economic Indicators That May Regain Focus in Policy Debate and Outlook**](https://www.stlouisfed.org/on-the-economy/2014/june/three-economic-indicators-that-may-regain-focus-in-policy-debate-and-outlook)
+:::
+
+::: {.publication-entry}
+<span>May 5, 2014</span>
+
+[**Why Inflation Matters in Setting Monetary Policy**](https://www.stlouisfed.org/on-the-economy/2014/may/why-inflation-matters-in-setting-monetary-policy)
+:::
+:::
+
+::: {.content-section .policy-list}
+## The FRED Blog
+
+::: {.publication-entry}
+<span>Sep. 21, 2020</span>
+
+[**The Fed’s balance sheet**](https://fredblog.stlouisfed.org/2020/09/the-feds-balance-sheet/)
+:::
+
+::: {.publication-entry}
+<span>Dec. 9, 2019</span>
+
+[**A lesson in measuring the federal debt**](https://fredblog.stlouisfed.org/2019/12/a-lesson-in-measuring-the-federal-debt/)
+:::
+:::
+
+::: {.content-section}
+## Federal Reserve Bank of St. Louis Annual Reports
+
+::: {.publication-entry}
+<span>2023</span>
+
+[**Prices, Wages and Workers: The Recent U.S. Inflation Experience**](https://www.stlouisfed.org/annual-report/2023/essay), with David Wheelock.
+:::
+
+::: {.publication-entry}
+<span>2021</span>
+
+[**The Blockchain Revolution: Decoding Digital Currencies**](https://www.stlouisfed.org/annual-report/2021/essay), with David Andolfatto.
+:::
+
+::: {.publication-entry}
+<span>2020</span>
+
+[**State and Local Governments Harness Federal Funding**](https://www.stlouisfed.org/annual-report/2020/state-and-local-government-finances), with Bill Dupor.
+:::
+
+::: {.publication-entry}
+<span>2011</span>
+
+[**Sovereign Debt: A Modern Greek Tragedy**](https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/files/pdfs/publications/pub_assets/pdf/ar/2011/essay.pdf), with Christopher J. Waller. [Spanish version](https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/files/pdfs/publications/pub_assets/pdf/ar/2011/2011-annual-report-spanish.pdf).
+:::
+:::
+
+::: {.content-section}
+## Regional Economist
+
+::: {.publication-entry}
+<span>2020</span>
+
+[**The U.S. Financial Landscape on the Eve of the Pandemic**](https://www.stlouisfed.org/publications/regional-economist/third-quarter-2020/us-financial-landscape-eve-pandemic)
+:::
+
+::: {.publication-entry}
+<span>2017</span>
+
+[**Making Ends Meet on the Federal Budget: Outlook and Challenges**](https://www.stlouisfed.org/publications/regional-economist/third-quarter-2017/making-ends-meet-on-the-federal-budget-outlook-and-challenges)
+:::
+
+::: {.publication-entry}
+<span>2017</span>
+
+[**A Short History of Prices, Inflation since the Founding of the U.S.**](https://www.stlouisfed.org/publications/regional-economist/second-quarter-2017/a-short-history-of-prices-inflation-since-founding-of-us)
+:::
+
+::: {.publication-entry}
+<span>2016</span>
+
+[**Where Did All the New Liquidity Go?**](https://www.stlouisfed.org/publications/regional-economist/january-2016/where-did-all-the-new-liquidity-go)
+:::
+
+::: {.publication-entry}
+<span>2014</span>
+
+[**The Federal Budget: How the U.S. Got Here and Where It Is Headed**](https://www.stlouisfed.org/publications/regional-economist/july-2014/the-federal-budget-how-the-us-got-here-and-where-it-is-headed)
+:::
+
+::: {.publication-entry}
+<span>2013</span>
+
+[**A View from the Fiscal Cliff**](https://www.stlouisfed.org/publications/regional-economist/april-2013/a-view-from-the-fiscal-cliff)
+:::
+:::
+
+::: {.content-section}
+## Economic Synopses
+
+::: {.publication-entry}
+<span>2020</span>
+
+[**Economic Realities and Consequences of the COVID-19 Pandemic—Part II: The Economy and Fiscal Policy**](https://fraser.stlouisfed.org/title/economic-synopses-6715/economic-realities-consequences-covid-19-pandemic-part-ii-624581)
+:::
+
+::: {.publication-entry}
+<span>2020</span>
+
+[**Economic Realities and Consequences of the COVID-19 Pandemic—Part I: Financial Markets and Monetary Policy**](https://fraser.stlouisfed.org/title/economic-synopses-6715/economic-realities-consequences-covid-19-pandemic-part-i-624580)
+:::
+
+::: {.publication-entry}
+<span>2016</span>
+
+[**A Perspective on Nominal Interest Rates**](https://fraser.stlouisfed.org/title/economic-synopses-6715/a-perspective-nominal-interest-rates-624489)
+:::
+
+::: {.publication-entry}
+<span>2016</span>
+
+[**A Closer Look at Federal Income Taxes**](https://fraser.stlouisfed.org/title/economic-synopses-6715/a-closer-look-federal-income-taxes-624487)
+:::
+
+::: {.publication-entry}
+<span>2016</span>
+
+[**U.S. Fiscal Policy: Reality and Outlook**](https://fraser.stlouisfed.org/title/economic-synopses-6715/us-fiscal-policy-624474)
+:::
+
+::: {.publication-entry}
+<span>2016</span>
+
+[**Revisiting GDP Growth Projections**](https://fraser.stlouisfed.org/title/economic-synopses-6715/revisiting-gdp-growth-projections-624469)
+:::
+
+::: {.publication-entry}
+<span>2016</span>
+
+[**Private Investment and the Great Recession**](https://fraser.stlouisfed.org/title/economic-synopses-6715/private-investment-great-recession-624465)
+:::
+
+::: {.publication-entry}
+<span>2014</span>
+
+[**Monetary Policy and the Output Gap**](https://fraser.stlouisfed.org/title/economic-synopses-6715/monetary-policy-output-gap-624437)
+:::
+
+::: {.publication-entry}
+<span>2014</span>
+
+[**Projecting GDP Growth Using Trends in Labor Force Participation**](https://fraser.stlouisfed.org/title/economic-synopses-6715/projecting-gdp-growth-using-trends-labor-force-participation-624436)
+:::
+
+::: {.publication-entry}
+<span>2014</span>
+
+[**Labor Market Update**](https://fraser.stlouisfed.org/title/economic-synopses-6715/labor-market-update-624417)
+:::
+
+::: {.publication-entry}
+<span>2013</span>
+
+[**U.S. Inflation and Its Components**](https://fraser.stlouisfed.org/title/economic-synopses-6715/us-inflation-components-624409)
+:::
+
+::: {.publication-entry}
+<span>2013</span>
+
+[**Winners and Losers in the Great Recession**](https://fraser.stlouisfed.org/title/economic-synopses-6715/winners-losers-great-recession-624388)
+:::
+
+::: {.publication-entry}
+<span>2013</span>
+
+[**Lessons from the Recent Recession: The Faster They Grow, the Harder They Fall**](https://fraser.stlouisfed.org/title/economic-synopses-6715/lessons-recent-recession-624386)
+:::
+
+::: {.publication-entry}
+<span>2012</span>
+
+[**The Fiscal Cliff in Context**](https://fraser.stlouisfed.org/title/economic-synopses-6715/fiscal-cliff-context-624375)
+:::
+
+::: {.publication-entry}
+<span>2012</span>
+
+[**Fiscal Policy in the Great Recession and Lessons from the Past**](https://fraser.stlouisfed.org/title/economic-synopses-6715/fiscal-policy-great-recession-lessons-past-624342)
+:::
+:::
+:::
