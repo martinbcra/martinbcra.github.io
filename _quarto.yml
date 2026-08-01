@@ -28,6 +28,7 @@ website:
 format:
   html:
     theme: cosmo
+    page-layout: full
     css: styles.css
     include-before-body: _includes/profile-bar.html
     link-external-newwindow: true
@@ -37,4 +38,3 @@ format:
 
 execute:
   freeze: auto
-

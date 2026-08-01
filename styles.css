@@ -87,6 +87,12 @@ main.content {
   padding: 0;
 }
 
+#quarto-content {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+}
+
 main.content {
   max-width: none;
   margin: 0;
