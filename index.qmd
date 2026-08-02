@@ -8,7 +8,7 @@ title-block-style: none
 ```{=html}
 <section class="home-hero">
   <div class="home-intro">
-    <p><strong>My research spans</strong> monetary economics; inflation; fiscal and monetary policy; central bank independence; sovereign debt and default; banking, financial markets and payment systems; cryptocurrencies and decentralized finance; and dynamic contracts and risk sharing.</p>
+    <p><strong>My research spans</strong> monetary economics; inflation; fiscal and monetary policy; central bank independence; sovereign debt and default; banking, risk sharing and financial markets; and payment systems, cryptocurrencies and decentralized finance.</p>
     <div class="home-actions">
       <a href="research.html">Explore my research</a>
       <a href="policy.html">Read policy work</a>
