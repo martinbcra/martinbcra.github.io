@@ -1,0 +1,22 @@
+---
+title: "Page Not Found"
+pagetitle: "Page Not Found | Fernando M. Martin"
+description: "The requested page could not be found"
+title-block-style: none
+search: false
+---
+
+::: {.not-found}
+<p class="not-found-code">404</p>
+
+## Page not found
+
+The page may have moved, or the address may be incorrect. You can return to the homepage or continue to the main sections of the site.
+
+<nav class="not-found-links" aria-label="Page not found navigation">
+  <a href="/">Home</a>
+  <a href="/research.html">Research</a>
+  <a href="/policy.html">Policy</a>
+  <a href="/cv.html">CV</a>
+</nav>
+:::

@@ -6,6 +6,7 @@ website:
   title: "Fernando M. Martin"
   site-url: "https://martinbcra.github.io"
   description: "Research and policy work by Fernando M. Martin"
+  favicon: "assets/favicon.svg"
   image: "assets/social-preview.jpg"
   image-alt: "Fernando M. Martin, macroeconomist and policy advisor"
   open-graph:
