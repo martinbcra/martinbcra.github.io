@@ -31,3 +31,20 @@ python scripts/build_cv_markdown.py "C:\Users\Fernando\Documents\My Work\My Info
 
 Replace `assets/martin-cv.pdf` with the latest PDF before rendering and
 publishing a CV update.
+
+## Updating the portrait
+
+The current high-resolution source is:
+
+`C:\Users\Fernando\Documents\My Work\My Info\martin-fernando-hires.jpg`
+
+The website uses the portrait in two project assets:
+
+- `assets/fernando-martin.jpg` — square crop displayed on the homepage and
+  identified as Fernando's image in `_includes/structured-data.html`
+- `assets/social-preview.jpg` — 1200 × 630 derivative used for Open Graph and
+  X link previews through `_quarto.yml`
+
+When the portrait changes, replace or regenerate both assets. Then verify the
+homepage image, the `Person` structured-data image and the Open Graph and X
+preview-image tags before publishing.
