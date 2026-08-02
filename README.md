@@ -20,6 +20,8 @@ To update, review and then publish, run:
 .\update-site.ps1 -Publish
 ```
 
+Alternatively, double-click `Publish Website.cmd`.
+
 Publication is never automatic: the script displays the pending Git changes
 and requires `YES` before it commits and pushes them. GitHub Pages then rebuilds
 the public site.

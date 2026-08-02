@@ -60,11 +60,27 @@ function Find-GitPath {
         Sort-Object FullName -Descending |
         Select-Object -First 1 -ExpandProperty FullName
 
+    $CodexBundledGit = Join-Path $env:USERPROFILE ".cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd\git.exe"
+
     return Find-CommandPath -Name "git" -Candidates @(
         (Join-Path $env:ProgramFiles "Git\cmd\git.exe"),
         (Join-Path ${env:ProgramFiles(x86)} "Git\cmd\git.exe"),
-        $GitHubDesktopGit
+        $GitHubDesktopGit,
+        $CodexBundledGit
     )
+}
+
+function Initialize-GitRuntime {
+    param(
+        [Parameter(Mandatory)]
+        [string]$GitPath
+    )
+
+    $GitRoot = Split-Path (Split-Path $GitPath -Parent) -Parent
+    $GitExecPath = Join-Path $GitRoot "mingw64\bin"
+    if (Test-Path -LiteralPath $GitExecPath) {
+        $env:GIT_EXEC_PATH = $GitExecPath
+    }
 }
 
 try {
@@ -120,6 +136,7 @@ try {
     }
 
     $Git = Find-GitPath
+    Initialize-GitRuntime $Git
 
     $CurrentBranch = (& $Git branch --show-current).Trim()
     if ($LASTEXITCODE -ne 0) {
