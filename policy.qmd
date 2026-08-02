@@ -219,7 +219,7 @@ Accessible analysis of inflation, fiscal and monetary policy, government debt, f
 ::: {.publication-entry}
 <span>2020</span>
 
-[**State and Local Governments Harness Federal Funding**](https://www.stlouisfed.org/annual-report/2020/state-and-local-government-finances), with Bill Dupor.
+[**State and Local Governments Harness Federal Funding**](https://fraser.stlouisfed.org/title/annual-report-federal-reserve-bank-st-louis-149/annual-report-2020-682798), with Bill Dupor.
 :::
 
 ::: {.publication-entry}
@@ -233,37 +233,37 @@ Accessible analysis of inflation, fiscal and monetary policy, government debt, f
 ## Regional Economist
 
 ::: {.publication-entry}
-<span>2020</span>
+<span>Aug. 10, 2020</span>
 
 [**The U.S. Financial Landscape on the Eve of the Pandemic**](https://www.stlouisfed.org/publications/regional-economist/third-quarter-2020/us-financial-landscape-eve-pandemic)
 :::
 
 ::: {.publication-entry}
-<span>2017</span>
+<span>Aug. 18, 2017</span>
 
 [**Making Ends Meet on the Federal Budget: Outlook and Challenges**](https://www.stlouisfed.org/publications/regional-economist/third-quarter-2017/making-ends-meet-on-the-federal-budget-outlook-and-challenges)
 :::
 
 ::: {.publication-entry}
-<span>2017</span>
+<span>Jul. 25, 2017</span>
 
 [**A Short History of Prices, Inflation since the Founding of the U.S.**](https://www.stlouisfed.org/publications/regional-economist/second-quarter-2017/a-short-history-of-prices-inflation-since-founding-of-us)
 :::
 
 ::: {.publication-entry}
-<span>2016</span>
+<span>Jan. 29, 2016</span>
 
 [**Where Did All the New Liquidity Go?**](https://www.stlouisfed.org/publications/regional-economist/january-2016/where-did-all-the-new-liquidity-go)
 :::
 
 ::: {.publication-entry}
-<span>2014</span>
+<span>Jul. 1, 2014</span>
 
 [**The Federal Budget: How the U.S. Got Here and Where It Is Headed**](https://www.stlouisfed.org/publications/regional-economist/july-2014/the-federal-budget-how-the-us-got-here-and-where-it-is-headed)
 :::
 
 ::: {.publication-entry}
-<span>2013</span>
+<span>Apr. 1, 2013</span>
 
 [**A View from the Fiscal Cliff**](https://www.stlouisfed.org/publications/regional-economist/april-2013/a-view-from-the-fiscal-cliff)
 :::
@@ -273,91 +273,91 @@ Accessible analysis of inflation, fiscal and monetary policy, government debt, f
 ## Economic Synopses
 
 ::: {.publication-entry}
-<span>2020</span>
+<span>Mar. 30, 2020</span>
 
 [**Economic Realities and Consequences of the COVID-19 Pandemic—Part II: The Economy and Fiscal Policy**](https://fraser.stlouisfed.org/title/economic-synopses-6715/economic-realities-consequences-covid-19-pandemic-part-ii-624581)
 :::
 
 ::: {.publication-entry}
-<span>2020</span>
+<span>Mar. 30, 2020</span>
 
 [**Economic Realities and Consequences of the COVID-19 Pandemic—Part I: Financial Markets and Monetary Policy**](https://fraser.stlouisfed.org/title/economic-synopses-6715/economic-realities-consequences-covid-19-pandemic-part-i-624580)
 :::
 
 ::: {.publication-entry}
-<span>2016</span>
+<span>Dec. 16, 2016</span>
 
 [**A Perspective on Nominal Interest Rates**](https://fraser.stlouisfed.org/title/economic-synopses-6715/a-perspective-nominal-interest-rates-624489)
 :::
 
 ::: {.publication-entry}
-<span>2016</span>
+<span>Nov. 4, 2016</span>
 
 [**A Closer Look at Federal Income Taxes**](https://fraser.stlouisfed.org/title/economic-synopses-6715/a-closer-look-federal-income-taxes-624487)
 :::
 
 ::: {.publication-entry}
-<span>2016</span>
+<span>May 20, 2016</span>
 
 [**U.S. Fiscal Policy: Reality and Outlook**](https://fraser.stlouisfed.org/title/economic-synopses-6715/us-fiscal-policy-624474)
 :::
 
 ::: {.publication-entry}
-<span>2016</span>
+<span>Mar. 4, 2016</span>
 
 [**Revisiting GDP Growth Projections**](https://fraser.stlouisfed.org/title/economic-synopses-6715/revisiting-gdp-growth-projections-624469)
 :::
 
 ::: {.publication-entry}
-<span>2016</span>
+<span>Jan. 8, 2016</span>
 
 [**Private Investment and the Great Recession**](https://fraser.stlouisfed.org/title/economic-synopses-6715/private-investment-great-recession-624465)
 :::
 
 ::: {.publication-entry}
-<span>2014</span>
+<span>Dec. 19, 2014</span>
 
 [**Monetary Policy and the Output Gap**](https://fraser.stlouisfed.org/title/economic-synopses-6715/monetary-policy-output-gap-624437)
 :::
 
 ::: {.publication-entry}
-<span>2014</span>
+<span>Nov. 24, 2014</span>
 
 [**Projecting GDP Growth Using Trends in Labor Force Participation**](https://fraser.stlouisfed.org/title/economic-synopses-6715/projecting-gdp-growth-using-trends-labor-force-participation-624436)
 :::
 
 ::: {.publication-entry}
-<span>2014</span>
+<span>Mar. 21, 2014</span>
 
 [**Labor Market Update**](https://fraser.stlouisfed.org/title/economic-synopses-6715/labor-market-update-624417)
 :::
 
 ::: {.publication-entry}
-<span>2013</span>
+<span>Dec. 6, 2013</span>
 
 [**U.S. Inflation and Its Components**](https://fraser.stlouisfed.org/title/economic-synopses-6715/us-inflation-components-624409)
 :::
 
 ::: {.publication-entry}
-<span>2013</span>
+<span>Apr. 26, 2013</span>
 
 [**Winners and Losers in the Great Recession**](https://fraser.stlouisfed.org/title/economic-synopses-6715/winners-losers-great-recession-624388)
 :::
 
 ::: {.publication-entry}
-<span>2013</span>
+<span>Mar. 29, 2013</span>
 
 [**Lessons from the Recent Recession: The Faster They Grow, the Harder They Fall**](https://fraser.stlouisfed.org/title/economic-synopses-6715/lessons-recent-recession-624386)
 :::
 
 ::: {.publication-entry}
-<span>2012</span>
+<span>Dec. 14, 2012</span>
 
 [**The Fiscal Cliff in Context**](https://fraser.stlouisfed.org/title/economic-synopses-6715/fiscal-cliff-context-624375)
 :::
 
 ::: {.publication-entry}
-<span>2012</span>
+<span>Jan. 6, 2012</span>
 
 [**Fiscal Policy in the Great Recession and Lessons from the Past**](https://fraser.stlouisfed.org/title/economic-synopses-6715/fiscal-policy-great-recession-lessons-past-624342)
 :::
