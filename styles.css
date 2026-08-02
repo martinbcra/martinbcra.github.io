@@ -387,7 +387,11 @@ main.content {
 }
 
 .policy-list .publication-entry {
-  grid-template-columns: 110px minmax(0, 1fr);
+  grid-template-columns: 135px minmax(0, 1fr);
+}
+
+.policy-list .publication-entry > p:first-child {
+  white-space: nowrap;
 }
 
 .policy-list .publication-entry p {
