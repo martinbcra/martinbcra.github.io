@@ -89,7 +89,7 @@ main.content {
 
 #quarto-content {
   width: 100%;
-  max-width: 1320px;
+  max-width: 1440px;
   margin-inline: auto;
 }
 
@@ -214,7 +214,7 @@ main.content {
 
 .home-lower {
   display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+  grid-template-columns: minmax(0, 2fr) minmax(360px, 1fr);
 }
 
 .selected-panel,

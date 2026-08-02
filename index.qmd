@@ -67,7 +67,7 @@ title-block-style: none
       <div><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S1094202509000180">A Positive Theory of Government Debt</a></h3><p><em>Review of Economic Dynamics</em></p></div>
     </article>
   </div>
-  <aside class="policy-panel">
+  <div class="policy-panel">
     <span class="eyebrow">Latest policy writing</span>
     <p class="policy-date">July 15, 2026 · On the Economy</p>
     <h2><a href="https://www.stlouisfed.org/on-the-economy/2026/jul/between-headline-core-inflation-excluding-energy-goods">Between Headline and Core: Inflation Excluding Energy Goods</a></h2>
@@ -77,6 +77,6 @@ title-block-style: none
     <hr>
     <p class="policy-date">October 17, 2025 · On the Economy</p>
     <h3><a href="https://www.stlouisfed.org/on-the-economy/2025/oct/is-us-above-target-inflation-regime">Is the U.S. in an Above-Target Inflation Regime?</a></h3>
-  </aside>
+  </div>
 </section>
 ```
