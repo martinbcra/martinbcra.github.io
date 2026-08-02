@@ -37,7 +37,7 @@ Research on monetary economics, fiscal and monetary policy, sovereign debt, bank
 ::: {.publication-entry}
 <span>04</span>
 
-[**How to Starve the Beast: Fiscal Policy Rules**](https://research.stlouisfed.org/wp/more/2019-026).
+[**How to Starve the Beast: Fiscal Policy Rules**](https://s3.amazonaws.com/real.stlouisfed.org/wp/2019/2019-026.pdf).
 :::
 
 ::: {.publication-entry}
