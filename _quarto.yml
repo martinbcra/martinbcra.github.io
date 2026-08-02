@@ -6,6 +6,15 @@ website:
   title: "Fernando M. Martin"
   site-url: "https://martinbcra.github.io"
   description: "Research and policy work by Fernando M. Martin"
+  image: "assets/social-preview.jpg"
+  image-alt: "Fernando M. Martin, macroeconomist and policy advisor"
+  open-graph:
+    locale: en_US
+    site-name: "Fernando M. Martin"
+  twitter-card:
+    creator: "@martinbcra"
+    site: "@martinbcra"
+    card-style: summary_large_image
   navbar:
     background: "#18364d"
     foreground: "#f7fafc"
@@ -30,6 +39,7 @@ format:
     theme: cosmo
     page-layout: full
     css: styles.css
+    include-in-header: _includes/structured-data.html
     include-before-body: _includes/profile-bar.html
     link-external-newwindow: true
     anchor-sections: false
