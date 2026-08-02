@@ -201,7 +201,7 @@ Accessible analysis of inflation, fiscal and monetary policy, government debt, f
 :::
 :::
 
-::: {.content-section}
+::: {.content-section .policy-list}
 ## Federal Reserve Bank of St. Louis Annual Reports
 
 ::: {.publication-entry}
@@ -229,7 +229,7 @@ Accessible analysis of inflation, fiscal and monetary policy, government debt, f
 :::
 :::
 
-::: {.content-section}
+::: {.content-section .policy-list}
 ## Regional Economist
 
 ::: {.publication-entry}
@@ -269,7 +269,7 @@ Accessible analysis of inflation, fiscal and monetary policy, government debt, f
 :::
 :::
 
-::: {.content-section}
+::: {.content-section .policy-list}
 ## Economic Synopses
 
 ::: {.publication-entry}
