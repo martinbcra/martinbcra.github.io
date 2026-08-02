@@ -138,9 +138,13 @@ try {
     $Git = Find-GitPath
     Initialize-GitRuntime $Git
 
-    $CurrentBranch = (& $Git branch --show-current).Trim()
+    $CurrentBranchOutput = & $Git branch --show-current
     if ($LASTEXITCODE -ne 0) {
         throw "Git could not determine the current branch."
+    }
+    $CurrentBranch = ([string]$CurrentBranchOutput).Trim()
+    if ([string]::IsNullOrWhiteSpace($CurrentBranch)) {
+        throw "Git did not report a current branch. Open this folder on the main branch, then try again."
     }
     if ($CurrentBranch -ne "main") {
         throw "Publishing is allowed only from the main branch. The current branch is '$CurrentBranch'."
