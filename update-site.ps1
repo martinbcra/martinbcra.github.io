@@ -177,7 +177,7 @@ try {
         throw "Git could not inspect the staged changes."
     }
 
-    Invoke-Checked $Git "push" "origin" "main"
+    Invoke-Checked $Git "push" "-u" "origin" "main"
     Write-Host "Published. GitHub Pages will rebuild the public site shortly." -ForegroundColor Green
 }
 catch {
