@@ -137,8 +137,9 @@ try {
 
     $Git = Find-GitPath
     Initialize-GitRuntime $Git
+    $GitSafeDirectory = $SiteRoot.Replace("\", "/")
 
-    $CurrentBranchOutput = & $Git branch --show-current
+    $CurrentBranchOutput = & $Git -c "safe.directory=$GitSafeDirectory" branch --show-current
     if ($LASTEXITCODE -ne 0) {
         throw "Git could not determine the current branch."
     }
@@ -150,13 +151,13 @@ try {
         throw "Publishing is allowed only from the main branch. The current branch is '$CurrentBranch'."
     }
 
-    $OriginUrl = (& $Git config --get remote.origin.url)
+    $OriginUrl = (& $Git -c "safe.directory=$GitSafeDirectory" config --get remote.origin.url)
     if (($LASTEXITCODE -ne 0) -or [string]::IsNullOrWhiteSpace($OriginUrl)) {
         throw "This folder is not connected to GitHub yet. Add a Git remote named 'origin', then run the publish command again."
     }
 
     Write-Host "`nChanges that would be published:" -ForegroundColor Cyan
-    Invoke-Checked $Git "status" "--short"
+    Invoke-Checked $Git "-c" "safe.directory=$GitSafeDirectory" "status" "--short"
 
     $Confirmation = Read-Host "After reviewing the local site, publish these changes? Type YES to continue"
     if ($Confirmation -cne "YES") {
@@ -169,19 +170,19 @@ try {
         $CommitMessage = "Update website"
     }
 
-    Invoke-Checked $Git "add" "--all"
-    & $Git diff --cached --quiet
+    Invoke-Checked $Git "-c" "safe.directory=$GitSafeDirectory" "add" "--all"
+    & $Git -c "safe.directory=$GitSafeDirectory" diff --cached --quiet
     if ($LASTEXITCODE -eq 0) {
         Write-Host "There are no new changes to commit." -ForegroundColor Yellow
     }
     elseif ($LASTEXITCODE -eq 1) {
-        Invoke-Checked $Git "commit" "-m" $CommitMessage
+        Invoke-Checked $Git "-c" "safe.directory=$GitSafeDirectory" "commit" "-m" $CommitMessage
     }
     else {
         throw "Git could not inspect the staged changes."
     }
 
-    Invoke-Checked $Git "push" "-u" "origin" "main"
+    Invoke-Checked $Git "-c" "safe.directory=$GitSafeDirectory" "push" "-u" "origin" "main"
     Write-Host "Published. GitHub Pages will rebuild the public site shortly." -ForegroundColor Green
 }
 catch {
