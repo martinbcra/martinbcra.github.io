@@ -9,9 +9,11 @@ website:
   image: "assets/social-preview.jpg"
   image-alt: "Fernando M. Martin, macroeconomist and policy advisor"
   open-graph:
+    image: "assets/social-preview.jpg"
     locale: en_US
     site-name: "Fernando M. Martin"
   twitter-card:
+    image: "assets/social-preview.jpg"
     creator: "@martinbcra"
     site: "@martinbcra"
     card-style: summary_large_image
