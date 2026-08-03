@@ -1,6 +1,11 @@
+Exit code: 0
+Wall time: 1 seconds
+Output:
 project:
   type: website
   output-dir: _site
+  resources:
+    - google1a0136e6e1c29825.html
 
 website:
   title: "Fernando M. Martin"
@@ -34,7 +39,7 @@ website:
       - text: CV
         href: cv.qmd
   page-footer:
-    left: "© Fernando M. Martin"
+    left: "Â© Fernando M. Martin"
     right: "Views expressed here are my own and do not necessarily reflect those of the Federal Reserve Bank of St. Louis or the Federal Reserve System."
 
 format:
@@ -51,3 +56,4 @@ format:
 
 execute:
   freeze: auto
+
