@@ -196,7 +196,33 @@ B.A. in Economics with minor in Business, Universidad Torcuato di Tella (Argenti
 
 “[How Widespread Are Price Increases in the U.S.?](https://www.stlouisfed.org/on-the-economy/2021/october/how-widespread-price-increases)”, On the Economy, 10/19/2021.
 
-“[What Are the Risks for Future Inflation?](https://www.stlouisfed.org/on-the-economy/2021/october/wha�m�G����ƭy�https://www.stlouisfed.org/on-the-economy/2017/march/where-federal-budget-going)”, On the Economy, 3/30/2017.
+“[What Are the Risks for Future Inflation?](https://www.stlouisfed.org/on-the-economy/2021/october/what-risks-future-inflation)”, On the Economy, 10/07/2021.
+
+“[Is Inflation Making a Comeback?](https://www.stlouisfed.org/on-the-economy/2021/april/inflation-making-comeback)”, On the Economy, 04/05/2021.
+
+“[Financing the U.S. Response to COVID-19](https://www.stlouisfed.org/on-the-economy/2020/december/financing-response-covid19)”, On the Economy, 12/01/2020.
+
+“[The Fed's balance sheet](https://fredblog.stlouisfed.org/2020/09/the-feds-balance-sheet/)”, The FRED Blog, 09/21/2020.
+
+“[The Impact of the Fed’s Response to COVID-19 So Far](https://www.stlouisfed.org/on-the-economy/2020/june/impact-feds-response-covid19)”, On the Economy, 06/16/2020.
+
+“[A lesson in measuring the federal debt](https://fredblog.stlouisfed.org/2019/12/a-lesson-in-measuring-the-federal-debt/)”, The FRED Blog, 12/09/2019.
+
+“[Monetary Policy’s Potential Effects on the Deficit, Debt and Fiscal Policy](https://www.stlouisfed.org/on-the-economy/2019/november/monetary-policy-effects-deficit-debt-fiscal-policy)”, On the Economy, 11/14/2019.
+
+“[Foreign Demand for Currency and the Fed’s Balance Sheet](https://www.stlouisfed.org/on-the-economy/2019/may/foreign-demand-currency-fed-balance-sheet)”, On the Economy, 5/7/2019.
+
+“[Safe Assets in the U.S. Economy](https://www.stlouisfed.org/on-the-economy/2018/december/safe-assets-us-economy)”, On the Economy, 12/10/2018.
+
+“[Fed Policies' Continued Effects on Short-Term Liquidity Markets](https://www.stlouisfed.org/on-the-economy/2018/october/fed-policies-continued-effects-short-term-liquidity-markets)”, On the Economy, 10/15/2018.
+
+“[GDP, Labor Force Participation and Economic Growth](https://www.stlouisfed.org/on-the-economy/2018/august/gdp-labor-force-participation-economic-growth)”, On the Economy, 8/6/2018.
+
+“[How Fiscal Realities Intersect with Monetary Policy](https://www.stlouisfed.org/on-the-economy/2018/january/fiscal-realities-intersect-monetary-policy)”, On the Economy, 1/4/2018.
+
+“[How Might Increases in the Fed Funds Rate Impact Other Interest Rates?](https://www.stlouisfed.org/on-the-economy/2017/october/increases-fed-funds-rate-impact-other-interest-rates)” On the Economy, 10/9/2017.
+
+“[Where Is the Federal Budget Going?](https://www.stlouisfed.org/on-the-economy/2017/march/where-federal-budget-going)”, On the Economy, 3/30/2017.
 
 “[Why Does Economic Growth Keep Slowing Down?](https://www.stlouisfed.org/on-the-economy/2017/february/why-economic-growth-slowing-down)” On the Economy, 2/9/2017.
 
