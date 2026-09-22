@@ -9,7 +9,7 @@ toc-title: "On this page"
 Fernando M. Martin  
 Senior Economic Policy Advisor II  
 Federal Reserve Bank of St. Louis  
-Updated August 2026
+Updated September 2026
 
 [Email](mailto:Fernando.M.Martin@stls.frb.org) · [Federal Reserve profile](https://www.stlouisfed.org/research/economists/martin) · [Download CV (PDF)](assets/martin-cv.pdf){.cv-download}
 :::
@@ -60,11 +60,11 @@ B.A. in Economics with minor in Business, Universidad Torcuato di Tella (Argenti
 
 ## Working Papers
 
-"[Monetary Policy and the COVID-19 Inflation Shock](https://s3.amazonaws.com/real.stlouisfed.org/wp/2025/2025-004.pdf)", with David Andolfatto.
+“[Fiscal Dominance and Central Bank Independence](https://s3.amazonaws.com/real.stlouisfed.org/wp/2020/2020-040.pdf)”.
+
+"[Monetary and Fiscal Policy during the COVID-19 Pandemic](https://s3.amazonaws.com/real.stlouisfed.org/wp/2025/2025-004.pdf)", with David Andolfatto.
 
 "[Taxation and the Global Allocation of Intangibles](https://doi.org/10.20955/wp.2025.025)", with Jesse LaBelle and Ana María Santacreu.
-
-“[Fiscal Dominance](https://s3.amazonaws.com/real.stlouisfed.org/wp/2020/2020-040.pdf)”.
 
 “[How to Starve the Beast: Fiscal Policy Rules](https://s3.amazonaws.com/real.stlouisfed.org/wp/2019/2019-026.pdf)”.
 
@@ -386,7 +386,7 @@ ABC News; Al Día en América; Bloomberg; Business Retirement Network; [Ceteris 
 
 2013: Breakfast with the Fed for Bankers, Little Rock Branch; Breakfast with the Fed for Educators, Louisville Branch; “Fed-ucation: The Fiscal Cliff” (Panelist), Federal Reserve Bank of St. Louis.
 
-2012: Dialogue with the Fed in Spanish, “[Deuda Soberana: Una Tragedia Griega Moderna](https://www.stlouisfed.org/dialogue-with-the-fed/deuda-soberana-una-tragedia-griega-moderna/videos/parte-2-la-habilidad-y-la-voluntad-de-pagar-deuda)”; Dialogue with the Fed (Panelist), “Sovereign Debt: A Greek Modern Tragedy”; Better Investing; Parkside Financial.
+2012: Dialogue with the Fed in Spanish, “Deuda Soberana: Una Tragedia Griega Moderna”; Dialogue with the Fed (Panelist), “Sovereign Debt: A Greek Modern Tragedy”; Better Investing; Parkside Financial.
 
 ## Teaching Experience
 

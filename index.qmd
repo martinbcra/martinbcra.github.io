@@ -25,17 +25,17 @@ title-block-style: none
   <div class="paper-grid">
     <article class="paper-card">
       <span class="item-number">01</span>
-      <h3><a href="https://s3.amazonaws.com/real.stlouisfed.org/wp/2025/2025-004.pdf">Monetary Policy and the COVID-19 Inflation Shock</a></h3>
-      <p>With David Andolfatto</p>
+      <h3><a href="https://s3.amazonaws.com/real.stlouisfed.org/wp/2020/2020-040.pdf">Fiscal Dominance and Central Bank Independence</a></h3>
     </article>
     <article class="paper-card">
       <span class="item-number">02</span>
-      <h3><a href="https://doi.org/10.20955/wp.2025.025">Taxation and the Global Allocation of Intangibles</a></h3>
-      <p>With Jesse LaBelle and Ana María Santacreu</p>
+      <h3><a href="https://s3.amazonaws.com/real.stlouisfed.org/wp/2025/2025-004.pdf">Monetary and Fiscal Policy during the COVID-19 Pandemic</a></h3>
+      <p>With David Andolfatto</p>
     </article>
     <article class="paper-card">
       <span class="item-number">03</span>
-      <h3><a href="https://s3.amazonaws.com/real.stlouisfed.org/wp/2020/2020-040.pdf">Fiscal Dominance</a></h3>
+      <h3><a href="https://doi.org/10.20955/wp.2025.025">Taxation and the Global Allocation of Intangibles</a></h3>
+      <p>With Jesse LaBelle and Ana María Santacreu</p>
     </article>
   </div>
 </section>
