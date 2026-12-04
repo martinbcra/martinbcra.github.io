@@ -2,6 +2,9 @@
 title: "Inflation"
 description: "Latest U.S. inflation slides and PCE and CPI inflation reports by Fernando M. Martin"
 title-block-style: none
+resources:
+  - assets/inflation/*.pdf
+  - assets/inflation/release_metadata.json
 ---
 
 ::: {.publication-page}
