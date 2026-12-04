@@ -1,0 +1,52 @@
+{
+  "source_commit": "507cf7a7a73c6e041ecdd4c7bc02d51e5051cf28",
+  "snapshot_at_utc": "2026-12-04T22:18:16.406709+00:00",
+  "latest_pce_month": "2026-10",
+  "latest_cpi_month": "2026-10",
+  "slide_pages": 40,
+  "fred": {
+    "pce": {
+      "series_id": "PCEEXENERGYGOODS",
+      "latest_month": "2026-10",
+      "sha256": "20a8dc02c0ce33a268053993212b2c46e06afb5c74cf50636a9bae0d5bf927c0",
+      "url": "https://fred.stlouisfed.org/series/PCEEXENERGYGOODS"
+    },
+    "cpi": {
+      "series_id": "CPIEXENERGYCOMMODITIES",
+      "latest_month": "2026-10",
+      "sha256": "5523edd86f49a250da9ab7fde1d95d26e4223248d9af9599c84af2e10a5c1057",
+      "url": "https://fred.stlouisfed.org/series/CPIEXENERGYCOMMODITIES"
+    }
+  },
+  "release_dates": {
+    "pce": "2026-11-25",
+    "cpi": "2026-11-10"
+  },
+  "rates": {
+    "pce": {
+      "month": "2026-10",
+      "values": [
+        0.03844588778464675,
+        0.031706445373119285,
+        0.03160703075957305,
+        0.0326111744583808
+      ]
+    },
+    "cpi": {
+      "month": "2026-10",
+      "values": [
+        0.040220550389723275,
+        0.028802125131005107,
+        0.028432536659037444,
+        0.02814909811880595
+      ]
+    }
+  },
+  "track": "fred",
+  "updated_at_central": "2026-12-04T16:20:46.100790-06:00",
+  "pdf_sha256": {
+    "inflation_slides.pdf": "1dec63e684a9bb5f57306448ba2d1bc0df74da153b8916e8be49c91e530fd3c9",
+    "inflation_release.pdf": "59c4c73c30a1a16e582d4e4960b1972bf06becf5be69cf4a0dbfe2c17162cacd",
+    "cpi_release.pdf": "3bbd2f34cec84b4732e1b510bd9f907c476a6676ca43a3e77e4d5f3372e21b42"
+  }
+}
