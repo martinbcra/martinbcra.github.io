@@ -12,6 +12,7 @@ title-block-style: none
     <div class="home-actions">
       <a href="research.html">Explore my research</a>
       <a href="policy.html">Read policy work</a>
+      <a href="inflation.html">Explore inflation data</a>
     </div>
   </div>
   <img class="portrait" src="assets/fernando-martin.jpg" alt="Fernando M. Martin">
