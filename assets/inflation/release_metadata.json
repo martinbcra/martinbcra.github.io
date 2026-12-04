@@ -1,6 +1,6 @@
 {
-  "source_commit": "507cf7a7a73c6e041ecdd4c7bc02d51e5051cf28",
-  "snapshot_at_utc": "2026-12-04T22:18:16.406709+00:00",
+  "source_commit": "4e2127ae76d0e96bf2c204b98b4dcd7d62a182d3",
+  "snapshot_at_utc": "2026-12-04T22:26:17.463770+00:00",
   "latest_pce_month": "2026-10",
   "latest_cpi_month": "2026-10",
   "slide_pages": 40,
@@ -43,9 +43,9 @@
     }
   },
   "track": "fred",
-  "updated_at_central": "2026-12-04T16:20:46.100790-06:00",
+  "updated_at_central": "2026-12-04T16:28:39.900943-06:00",
   "pdf_sha256": {
-    "inflation_slides.pdf": "1dec63e684a9bb5f57306448ba2d1bc0df74da153b8916e8be49c91e530fd3c9",
+    "inflation_slides.pdf": "9a4d98f549714ee2d0a34c3a61f7ad003550eee397d1f1c55b9ba1f4117a1f72",
     "inflation_release.pdf": "59c4c73c30a1a16e582d4e4960b1972bf06becf5be69cf4a0dbfe2c17162cacd",
     "cpi_release.pdf": "3bbd2f34cec84b4732e1b510bd9f907c476a6676ca43a3e77e4d5f3372e21b42"
   }
