@@ -363,6 +363,97 @@ main.content {
   border-top: 3px solid var(--fm-slate);
 }
 
+.inflation-content {
+  padding: 1.6rem clamp(1.1rem, 7vw, 6rem) 3rem;
+}
+
+.inflation-rates + .inflation-rates,
+.inflation-releases {
+  margin-top: 1.6rem;
+}
+
+.inflation-content h2,
+.inflation-content h3 {
+  margin: 0 0 0.35rem;
+  color: var(--fm-navy);
+  font-weight: 500;
+}
+
+.inflation-rates h2 {
+  font-size: 1.25rem;
+}
+
+.inflation-content p {
+  margin: 0;
+  color: var(--fm-muted);
+}
+
+.inflation-rates p,
+.inflation-date {
+  font-size: 0.86rem;
+}
+
+.inflation-figures {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0.65rem 0 0;
+  border-bottom: 1px solid var(--fm-line);
+}
+
+.inflation-figures div {
+  padding: 0.5rem 0.7rem;
+}
+
+.inflation-highlight {
+  background: var(--fm-pale);
+}
+
+.inflation-figures dt {
+  color: var(--fm-muted);
+  font-size: 0.87rem;
+  font-weight: 500;
+}
+
+.inflation-figures dd {
+  margin: 0;
+  color: var(--fm-navy);
+  font-size: 1.35rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.inflation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 0.8rem;
+}
+
+.inflation-grid article {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.8rem;
+  padding: 0.9rem 1rem;
+  border-top: 3px solid var(--fm-slate);
+  background: var(--fm-pale);
+}
+
+.inflation-grid h3 {
+  font-size: 1.08rem;
+}
+
+@media (max-width: 700px) {
+  .inflation-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .inflation-figures {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .publication-entry {
   display: grid;
   grid-template-columns: 68px minmax(0, 1fr);

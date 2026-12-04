@@ -31,6 +31,8 @@ website:
         href: research.qmd
       - text: Policy
         href: policy.qmd
+      - text: Inflation
+        href: inflation.qmd
       - text: About
         href: about.qmd
       - text: CV

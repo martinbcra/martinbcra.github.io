@@ -1,0 +1,75 @@
+---
+title: "Inflation"
+description: "Latest U.S. inflation slides and PCE and CPI inflation reports by Fernando M. Martin"
+title-block-style: none
+---
+
+::: {.publication-page}
+::: {.page-intro}
+# Inflation
+
+Charts and monthly reports on U.S. inflation, covering personal consumption expenditures (PCE) and the consumer price index (CPI).
+:::
+
+```{=html}
+<div class="inflation-content">
+  <section class="inflation-rates" aria-labelledby="pce-rates">
+    <h2 id="pce-rates">PCE inflation rates</h2>
+    <p><strong><time datetime="2026-10">October 2026</time></strong> · 12-month change, seasonally adjusted</p>
+    <dl class="inflation-figures">
+      <div><dt>Headline</dt><dd>3.84%</dd></div>
+      <div class="inflation-highlight"><dt>Ex Energy Goods</dt><dd>3.18%</dd></div>
+      <div><dt>Ex Energy</dt><dd>3.16%</dd></div>
+      <div><dt>Ex Energy &amp; Food</dt><dd>3.26%</dd></div>
+    </dl>
+  </section>
+
+  <section class="inflation-rates" aria-labelledby="cpi-rates">
+    <h2 id="cpi-rates">CPI inflation rates</h2>
+    <p><strong><time datetime="2026-10">October 2026</time></strong> · 12-month change, not seasonally adjusted</p>
+    <dl class="inflation-figures">
+      <div><dt>Headline</dt><dd>4.02%</dd></div>
+      <div class="inflation-highlight"><dt>Ex Energy Commodities</dt><dd>2.88%</dd></div>
+      <div><dt>Ex Energy</dt><dd>2.84%</dd></div>
+      <div><dt>Ex Energy &amp; Food</dt><dd>2.81%</dd></div>
+    </dl>
+  </section>
+
+  <section class="inflation-releases" aria-labelledby="latest-releases">
+    <h2 id="latest-releases">Latest releases</h2>
+    <div class="inflation-grid">
+      <article>
+        <div>
+          <h3>Inflation Slides</h3>
+          <p>Full presentation on U.S. inflation</p>
+        </div>
+        <div>
+          <p class="inflation-date">Updated <time datetime="2026-11-25">November 25, 2026</time></p>
+          <a href="assets/inflation/inflation_slides.pdf" aria-label="View Inflation Slides PDF">View PDF ↗</a>
+        </div>
+      </article>
+      <article>
+        <div>
+          <h3>PCE Inflation Report</h3>
+          <p>PCE inflation aggregates, expenditure shares and dynamic inflation measures.</p>
+        </div>
+        <div>
+          <p class="inflation-date">Updated <time datetime="2026-11-25">November 25, 2026</time></p>
+          <a href="assets/inflation/inflation_release.pdf" aria-label="View PCE Inflation Report PDF">View PDF ↗</a>
+        </div>
+      </article>
+      <article>
+        <div>
+          <h3>CPI Inflation Report</h3>
+          <p>CPI inflation aggregates.</p>
+        </div>
+        <div>
+          <p class="inflation-date">Updated <time datetime="2026-11-10">November 10, 2026</time></p>
+          <a href="assets/inflation/cpi_release.pdf" aria-label="View CPI Inflation Report PDF">View PDF ↗</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>
+```
+:::
