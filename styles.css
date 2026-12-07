@@ -442,6 +442,32 @@ main.content {
   font-size: 1.08rem;
 }
 
+.inflation-chart {
+  margin-top: 2.2rem;
+}
+
+.inflation-chart h2 {
+  font-size: 1.25rem;
+}
+
+.inflation-chart p {
+  font-size: 0.86rem;
+}
+
+.inflation-chart figure {
+  margin: 1rem 0 0;
+}
+
+.inflation-chart a,
+.inflation-chart img {
+  display: block;
+}
+
+.inflation-chart img {
+  width: 100%;
+  height: auto;
+}
+
 @media (max-width: 700px) {
   .inflation-grid {
     grid-template-columns: 1fr;
