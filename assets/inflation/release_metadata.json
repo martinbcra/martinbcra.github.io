@@ -1,6 +1,6 @@
 {
-  "source_commit": "4e2127ae76d0e96bf2c204b98b4dcd7d62a182d3",
-  "snapshot_at_utc": "2026-12-04T22:26:17.463770+00:00",
+  "source_commit": "9956ae163f2413d7b9ea646b470c6118c4d6cf3a",
+  "snapshot_at_utc": "2026-12-07T21:11:31.856270+00:00",
   "latest_pce_month": "2026-10",
   "latest_cpi_month": "2026-10",
   "slide_pages": 40,
@@ -43,20 +43,20 @@
     }
   },
   "track": "fred",
-  "updated_at_central": "2026-12-04T16:28:39.900943-06:00",
-  "pdf_sha256": {
-    "inflation_slides.pdf": "9a4d98f549714ee2d0a34c3a61f7ad003550eee397d1f1c55b9ba1f4117a1f72",
-    "inflation_release.pdf": "59c4c73c30a1a16e582d4e4960b1972bf06becf5be69cf4a0dbfe2c17162cacd",
-    "cpi_release.pdf": "3bbd2f34cec84b4732e1b510bd9f907c476a6676ca43a3e77e4d5f3372e21b42"
-  },
   "pce_chart": {
     "filename": "pce_inflation.png",
-    "sha256": "023010974213018fc5443925b1fee96fd198ab6eba2f37abb793af4f29608c8c",
-    "width": 2468,
-    "height": 938,
+    "sha256": "c50d9574e3d8d1943ec8b83cbb99638671491b038ee75fca0bf1eadd201de7ed",
+    "width": 2469,
+    "height": 937,
     "first_month": "2012-01",
     "latest_month": "2026-10",
     "method": "FRED:PCEEXENERGYGOODS",
     "source_pdf_sha256": "59c4c73c30a1a16e582d4e4960b1972bf06becf5be69cf4a0dbfe2c17162cacd"
+  },
+  "updated_at_central": "2026-12-07T15:14:40.922186-06:00",
+  "pdf_sha256": {
+    "inflation_slides.pdf": "39725da1dd74903f2f546417b8bd2295772eab2c7934050955edcc549b48950f",
+    "inflation_release.pdf": "59c4c73c30a1a16e582d4e4960b1972bf06becf5be69cf4a0dbfe2c17162cacd",
+    "cpi_release.pdf": "3bbd2f34cec84b4732e1b510bd9f907c476a6676ca43a3e77e4d5f3372e21b42"
   }
 }

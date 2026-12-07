@@ -48,8 +48,8 @@ Charts and monthly reports on U.S. inflation, covering personal consumption expe
           <p>Full presentation on U.S. inflation</p>
         </div>
         <div>
-          <p class="inflation-date">Updated <time datetime="2026-12-04">December 4, 2026</time></p>
-          <a href="assets/inflation/inflation_slides.pdf?v=9a4d98f54971" aria-label="View Inflation Slides PDF">View PDF ↗</a>
+          <p class="inflation-date">Updated <time datetime="2026-12-07">December 7, 2026</time></p>
+          <a href="assets/inflation/inflation_slides.pdf?v=39725da1dd74" aria-label="View Inflation Slides PDF">View PDF ↗</a>
         </div>
       </article>
       <article>
@@ -78,8 +78,8 @@ Charts and monthly reports on U.S. inflation, covering personal consumption expe
     <h2 id="pce-inflation-chart">PCE headline vs. ex Energy Goods</h2>
     <p>12-month change, seasonally adjusted &middot; January 2012&ndash;<time datetime="2026-10">October 2026</time></p>
     <figure>
-      <a href="assets/inflation/pce_inflation.png?v=023010974213" aria-label="View the PCE inflation chart at full resolution">
-        <img id="pce-inflation-image" src="assets/inflation/pce_inflation.png?v=023010974213" width="2468" height="938" alt="Headline PCE and PCE ex Energy Goods: 12-month inflation rates since January 2012." loading="lazy" decoding="async">
+      <a href="assets/inflation/pce_inflation.png?v=c50d9574e3d8" aria-label="View the PCE inflation chart at full resolution">
+        <img id="pce-inflation-image" src="assets/inflation/pce_inflation.png?v=c50d9574e3d8" width="2469" height="937" alt="Headline PCE and PCE ex Energy Goods: 12-month inflation rates since January 2012." loading="lazy" decoding="async">
       </a>
     </figure>
   </section>
