@@ -30,12 +30,12 @@ Charts and monthly reports on U.S. inflation, covering personal consumption expe
 
   <section class="inflation-rates" aria-labelledby="cpi-rates">
     <h2 id="cpi-rates">CPI inflation rates</h2>
-    <p><strong><time datetime="2026-10">October 2026</time></strong> · 12-month change, not seasonally adjusted</p>
+    <p><strong><time datetime="2026-11">November 2026</time></strong> · 12-month change, not seasonally adjusted</p>
     <dl class="inflation-figures">
-      <div><dt>Headline</dt><dd>4.02%</dd></div>
-      <div class="inflation-highlight"><dt>Ex Energy Commodities</dt><dd>2.88%</dd></div>
-      <div><dt>Ex Energy</dt><dd>2.84%</dd></div>
-      <div><dt>Ex Energy &amp; Food</dt><dd>2.81%</dd></div>
+      <div><dt>Headline</dt><dd>3.68%</dd></div>
+      <div class="inflation-highlight"><dt>Ex Energy Commodities</dt><dd>2.98%</dd></div>
+      <div><dt>Ex Energy</dt><dd>2.96%</dd></div>
+      <div><dt>Ex Energy &amp; Food</dt><dd>2.89%</dd></div>
     </dl>
   </section>
 
@@ -48,8 +48,8 @@ Charts and monthly reports on U.S. inflation, covering personal consumption expe
           <p>Full presentation on U.S. inflation</p>
         </div>
         <div>
-          <p class="inflation-date">Updated <time datetime="2026-12-07">December 7, 2026</time></p>
-          <a href="assets/inflation/inflation_slides.pdf?v=8eb4447c05f9" aria-label="View Inflation Slides PDF">View PDF ↗</a>
+          <p class="inflation-date">Updated <time datetime="2026-12-10">December 10, 2026</time></p>
+          <a href="assets/inflation/inflation_slides.pdf?v=ef954372589e" aria-label="View Inflation Slides PDF">View PDF ↗</a>
         </div>
       </article>
       <article>
@@ -68,8 +68,8 @@ Charts and monthly reports on U.S. inflation, covering personal consumption expe
           <p>CPI inflation aggregates.</p>
         </div>
         <div>
-          <p class="inflation-date">Updated <time datetime="2026-11-10">November 10, 2026</time></p>
-          <a href="assets/inflation/cpi_release.pdf?v=3bbd2f34cec8" aria-label="View CPI Inflation Report PDF">View PDF ↗</a>
+          <p class="inflation-date">Updated <time datetime="2026-12-10">December 10, 2026</time></p>
+          <a href="assets/inflation/cpi_release.pdf?v=4681118927ec" aria-label="View CPI Inflation Report PDF">View PDF ↗</a>
         </div>
       </article>
     </div>
