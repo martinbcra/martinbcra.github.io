@@ -394,28 +394,37 @@ main.content {
 }
 
 .inflation-figures {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: 100%;
+  border-collapse: collapse;
   margin: 0.65rem 0 0;
   border-bottom: 1px solid var(--fm-line);
 }
 
-.inflation-figures div {
+.inflation-figures th,
+.inflation-figures td {
   padding: 0.5rem 0.7rem;
+  text-align: center;
 }
 
 .inflation-highlight {
   background: var(--fm-pale);
 }
 
-.inflation-figures dt {
+.inflation-figures th {
   color: var(--fm-muted);
   font-size: 0.87rem;
   font-weight: 500;
 }
 
-.inflation-figures dd {
-  margin: 0;
+.inflation-figures tbody tr {
+  border-top: 1px solid var(--fm-line);
+}
+
+.inflation-figures th:first-child {
+  text-align: left;
+}
+
+.inflation-figures td {
   color: var(--fm-navy);
   font-size: 1.35rem;
   font-variant-numeric: tabular-nums;
@@ -475,8 +484,17 @@ main.content {
 }
 
 @media (max-width: 520px) {
-  .inflation-figures {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .inflation-figures th,
+  .inflation-figures td {
+    padding: 0.4rem 0.22rem;
+  }
+
+  .inflation-figures th {
+    font-size: 0.72rem;
+  }
+
+  .inflation-figures td {
+    font-size: 0.9rem;
   }
 }
 

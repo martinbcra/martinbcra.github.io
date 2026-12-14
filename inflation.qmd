@@ -19,24 +19,30 @@ Charts and monthly reports on U.S. inflation, covering personal consumption expe
 <div class="inflation-content">
   <section class="inflation-rates" aria-labelledby="pce-rates">
     <h2 id="pce-rates">PCE inflation rates</h2>
-    <p><strong><time datetime="2026-10">October 2026</time></strong> · 12-month change, seasonally adjusted</p>
-    <dl class="inflation-figures">
-      <div><dt>Headline</dt><dd>3.84%</dd></div>
-      <div class="inflation-highlight"><dt>Ex Energy Goods</dt><dd>3.17%</dd></div>
-      <div><dt>Ex Energy</dt><dd>3.16%</dd></div>
-      <div><dt>Ex Energy &amp; Food</dt><dd>3.26%</dd></div>
-    </dl>
+    <p><strong><time datetime="2026-10">October 2026</time></strong> · seasonally adjusted</p>
+    <table class="inflation-figures" aria-labelledby="pce-rates">
+      <thead>
+        <tr><th scope="col">Period</th><th scope="col">Headline</th><th scope="col" class="inflation-highlight">Ex Energy Goods</th><th scope="col">Ex Energy</th><th scope="col">Ex Energy &amp; Food</th></tr>
+      </thead>
+      <tbody>
+        <tr data-period="monthly"><th scope="row">1-month change</th><td>0.32%</td><td class="inflation-highlight">0.31%</td><td>0.30%</td><td>0.29%</td></tr>
+        <tr data-period="yearly"><th scope="row">12-month change</th><td>3.84%</td><td class="inflation-highlight">3.17%</td><td>3.16%</td><td>3.26%</td></tr>
+      </tbody>
+    </table>
   </section>
 
   <section class="inflation-rates" aria-labelledby="cpi-rates">
     <h2 id="cpi-rates">CPI inflation rates</h2>
-    <p><strong><time datetime="2026-11">November 2026</time></strong> · 12-month change, not seasonally adjusted</p>
-    <dl class="inflation-figures">
-      <div><dt>Headline</dt><dd>3.68%</dd></div>
-      <div class="inflation-highlight"><dt>Ex Energy Commodities</dt><dd>2.98%</dd></div>
-      <div><dt>Ex Energy</dt><dd>2.96%</dd></div>
-      <div><dt>Ex Energy &amp; Food</dt><dd>2.89%</dd></div>
-    </dl>
+    <p><strong><time datetime="2026-11">November 2026</time></strong> · not seasonally adjusted</p>
+    <table class="inflation-figures" aria-labelledby="cpi-rates">
+      <thead>
+        <tr><th scope="col">Period</th><th scope="col">Headline</th><th scope="col" class="inflation-highlight">Ex Energy Commodities</th><th scope="col">Ex Energy</th><th scope="col">Ex Energy &amp; Food</th></tr>
+      </thead>
+      <tbody>
+        <tr data-period="monthly"><th scope="row">1-month change</th><td>-0.44%</td><td class="inflation-highlight">0.04%</td><td>0.05%</td><td>0.01%</td></tr>
+        <tr data-period="yearly"><th scope="row">12-month change</th><td>3.68%</td><td class="inflation-highlight">2.98%</td><td>2.96%</td><td>2.89%</td></tr>
+      </tbody>
+    </table>
   </section>
 
   <section class="inflation-releases" aria-labelledby="latest-releases">
