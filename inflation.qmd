@@ -54,8 +54,8 @@ Charts and monthly reports on U.S. inflation, covering personal consumption expe
           <p>Full presentation on U.S. inflation</p>
         </div>
         <div>
-          <p class="inflation-date">Updated <time datetime="2026-12-10">December 10, 2026</time></p>
-          <a href="assets/inflation/inflation_slides.pdf?v=ef954372589e" aria-label="View Inflation Slides PDF">View PDF ↗</a>
+          <p class="inflation-date">Updated <time datetime="2026-12-14">December 14, 2026</time></p>
+          <a href="assets/inflation/inflation_slides.pdf?v=f4bcaad229c2" aria-label="View Inflation Slides PDF">View PDF ↗</a>
         </div>
       </article>
       <article>
@@ -65,7 +65,7 @@ Charts and monthly reports on U.S. inflation, covering personal consumption expe
         </div>
         <div>
           <p class="inflation-date">Updated <time datetime="2026-11-25">November 25, 2026</time></p>
-          <a href="assets/inflation/inflation_release.pdf?v=59c4c73c30a1" aria-label="View PCE Inflation Report PDF">View PDF ↗</a>
+          <a href="assets/inflation/inflation_release.pdf?v=d73b830e1497" aria-label="View PCE Inflation Report PDF">View PDF ↗</a>
         </div>
       </article>
       <article>
@@ -75,7 +75,7 @@ Charts and monthly reports on U.S. inflation, covering personal consumption expe
         </div>
         <div>
           <p class="inflation-date">Updated <time datetime="2026-12-10">December 10, 2026</time></p>
-          <a href="assets/inflation/cpi_release.pdf?v=4681118927ec" aria-label="View CPI Inflation Report PDF">View PDF ↗</a>
+          <a href="assets/inflation/cpi_release.pdf?v=d92a344d4b35" aria-label="View CPI Inflation Report PDF">View PDF ↗</a>
         </div>
       </article>
     </div>
