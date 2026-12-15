@@ -1,6 +1,6 @@
 {
-  "source_commit": "08c5041b3904b6d31dba3636dbe9f49f31b2563c",
-  "snapshot_at_utc": "2026-12-15T01:04:04.148638+00:00",
+  "source_commit": "37a334c50902df6842a862f88d764d5a48fda41e",
+  "snapshot_at_utc": "2026-12-15T01:16:17.093494+00:00",
   "latest_pce_month": "2026-10",
   "latest_cpi_month": "2026-11",
   "slide_pages": 40,
@@ -66,9 +66,9 @@
     "method": "FRED:PCEEXENERGYGOODS",
     "source_pdf_sha256": "26ed6624cf55c741824ad3c1c5c1a31a187427a0ae11b93cab5238124731d0a8"
   },
-  "updated_at_central": "2026-12-14T19:06:28.597247-06:00",
+  "updated_at_central": "2026-12-14T19:18:57.274024-06:00",
   "pdf_sha256": {
-    "inflation_slides.pdf": "c825b6cff1c6dac769175849a1705c32ae936efad4d2f5e773698f7f8245f379",
+    "inflation_slides.pdf": "5952957982e0428e2997f12a4cf93fd2eb43582a5c5d5e2438016111b9d40a4c",
     "inflation_release.pdf": "26ed6624cf55c741824ad3c1c5c1a31a187427a0ae11b93cab5238124731d0a8",
     "cpi_release.pdf": "d92a344d4b35c368327e10f5f4a426a53600ae4ec2dab0abf9ef879d79a5d87b"
   }
