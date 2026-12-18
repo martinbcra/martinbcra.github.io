@@ -1,9 +1,9 @@
 {
-  "source_commit": "ec4ff3d01dfe4fee8b3bbf5ae188da9096fe1c5f",
-  "snapshot_at_utc": "2026-12-17T18:00:02.791749+00:00",
+  "source_commit": "c99ef6463227a975eccca2830e5f874b565c928d",
+  "snapshot_at_utc": "2026-12-18T03:05:11.412879+00:00",
   "latest_pce_month": "2026-10",
   "latest_cpi_month": "2026-11",
-  "slide_pages": 40,
+  "slide_pages": 46,
   "fred": {
     "pce": {
       "series_id": "PCEEXENERGYGOODS",
@@ -18,7 +18,7 @@
       "url": "https://fred.stlouisfed.org/series/CPIEXENERGYCOMMODITIES"
     }
   },
-  "public_slide_pages": 36,
+  "public_slide_pages": 42,
   "release_dates": {
     "pce": "2026-11-25",
     "cpi": "2026-12-10"
@@ -66,9 +66,9 @@
     "method": "FRED:PCEEXENERGYGOODS",
     "source_pdf_sha256": "26ed6624cf55c741824ad3c1c5c1a31a187427a0ae11b93cab5238124731d0a8"
   },
-  "updated_at_central": "2026-12-17T12:02:55.430579-06:00",
+  "updated_at_central": "2026-12-17T21:07:55.148539-06:00",
   "pdf_sha256": {
-    "inflation_slides.pdf": "bd5726f73ddcd43a0ae105b113c09acb4f5ca333a7545aaddbcec456852da82a",
+    "inflation_slides.pdf": "1c756b08fa64390de3beace27cea7beb126f89dd1403bf9193df838086eb36bf",
     "inflation_release.pdf": "26ed6624cf55c741824ad3c1c5c1a31a187427a0ae11b93cab5238124731d0a8",
     "cpi_release.pdf": "d92a344d4b35c368327e10f5f4a426a53600ae4ec2dab0abf9ef879d79a5d87b"
   }
