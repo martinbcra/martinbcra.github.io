@@ -54,8 +54,8 @@ Charts and monthly reports on U.S. inflation, covering personal consumption expe
           <p>Full presentation on U.S. inflation</p>
         </div>
         <div>
-          <p class="inflation-date">Updated <time datetime="2026-12-17">December 17, 2026</time></p>
-          <a href="assets/inflation/inflation_slides.pdf?v=669a18652a9b" aria-label="View Inflation Slides PDF">View PDF ↗</a>
+          <p class="inflation-date">Updated <time datetime="2026-12-18">December 18, 2026</time></p>
+          <a href="assets/inflation/inflation_slides.pdf?v=bbc9ef59adf5" aria-label="View Inflation Slides PDF">View PDF ↗</a>
         </div>
       </article>
       <article>
